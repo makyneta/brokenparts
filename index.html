@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Metadados -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Styles -->
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles/index.css">
+<!-- Scripts -->
+<script src="assets/scripts/index.js" defer></script>
+<!-- Title_Favicon-->
+<title>Broken Parts | Alius × Nickz × Shin</title>
+<link rel="icon" href="assets/images/cover.jpg" type="image/jpg">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+
+  <!-- Particles -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Lightning deco -->
+  <div class="lightning-deco">
+    <svg class="bolt" width="60" height="100" viewBox="0 0 60 100" fill="none">
+      <path d="M35 0L10 55H28L18 100L52 38H32L35 0Z" fill="#4da3ff"/>
+    </svg>
+    <svg class="bolt" width="60" height="100" viewBox="0 0 60 100" fill="none">
+      <path d="M35 0L10 55H28L18 100L52 38H32L35 0Z" fill="#4da3ff"/>
+    </svg>
+  </div>
+
+  <!-- Cover -->
+  <div class="cover-wrap">
+    <div class="cover-glow"></div>
+    <img class="cover-art" src="assets/images/cover.jpg" alt="Broken Parts Cover Art" onerror="this.style.background='rgba(26,122,255,0.2)';this.style.display='flex';this.alt='BP'">
+  </div>
+
+  <!-- Title -->
+  <div class="title-area">
+    <div class="artists-label">ALIUS &nbsp;×&nbsp; NICKZ &nbsp;×&nbsp; SHIN</div>
+    <div class="song-title">BROKEN <span>PARTS</span></div>
+    <div id="release-badge" class="release-badge">
+      <div class="dot"></div>
+      <span id="badge-text">PRÉ-SAVE — 20 MARÇO 2026</span>
+    </div>
+    <div class="released-banner" id="released-banner">
+      ✦ &nbsp; DISPONÍVEL AGORA &nbsp; ✦
+    </div>
+  </div>
+
+  <!-- Countdown -->
+  <div class="countdown-section" id="countdown-section">
+    <div class="countdown-label">Lançamento em</div>
+    <div class="countdown-grid">
+      <div class="countdown-unit">
+        <div class="countdown-num" id="cd-days">00</div>
+        <div class="countdown-text">Dias</div>
+      </div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-unit">
+        <div class="countdown-num" id="cd-hours">00</div>
+        <div class="countdown-text">Horas</div>
+      </div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-unit">
+        <div class="countdown-num" id="cd-mins">00</div>
+        <div class="countdown-text">Min</div>
+      </div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-unit">
+        <div class="countdown-num" id="cd-secs">00</div>
+        <div class="countdown-text">Seg</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Platforms -->
+  <div class="platforms-section">
+    <div class="platforms-title" id="platforms-label">Faça o Pré-save em...</div>
+    <div class="platforms-grid" id="platforms-grid">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ARTISTS -->
+<section class="artists-section">
+  <div class="section-heading">Os Artistas</div>
+  <div class="artists-row">
+
+    <div class="artist-card" onclick="openPopup('alius')">
+      <div class="artist-avatar">
+        <!-- ALIUS PHOTO: substitui o src pelo caminho da foto, ex: src="photos/alius.jpg" -->
+        <img src="assets/images/alius.jpg" alt="ALIUS"
+          onerror="this.style.display='none';this.parentElement.setAttribute('data-initial','A')">
+        <span class="follow-hint">Seguir</span>
+      </div>
+      <div class="artist-name">ALIUS</div>
+      <button class="follow-btn" onclick="event.stopPropagation();openPopup('alius')">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+        Seguir
+      </button>
+    </div>
+
+    <div class="artist-card" onclick="openPopup('nickz')">
+      <div class="artist-avatar">
+        <!-- NICKZ PHOTO: substitui o src pelo caminho da foto, ex: src="photos/nickz.jpg" -->
+        <img src="assets/images/nickz.jpg" alt="NICKZ"
+          onerror="this.style.display='none';this.parentElement.setAttribute('data-initial','N')">
+        <span class="follow-hint">Seguir</span>
+      </div>
+      <div class="artist-name">NICKZ</div>
+      <button class="follow-btn" onclick="event.stopPropagation();openPopup('nickz')">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+        Seguir
+      </button>
+    </div>
+
+    <div class="artist-card" onclick="openPopup('shin')">
+      <div class="artist-avatar">
+        <!-- SHIN PHOTO: substitui o src pelo caminho da foto, ex: src="photos/shin.jpg" -->
+        <img src="assets/images/shin.jpg" alt="SHIN"
+          onerror="this.style.display='none';this.parentElement.setAttribute('data-initial','S')">
+        <span class="follow-hint">Seguir</span>
+      </div>
+      <div class="artist-name">SHIN</div>
+      <button class="follow-btn" onclick="event.stopPropagation();openPopup('shin')">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+        Seguir
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<footer><a href="https://makyneta.github.io">
+ Copyright © Makyneta Unipessoal, Lda.</a>
+</footer>
+
+<!-- POPUP OVERLAY -->
+<div class="overlay" id="overlay" onclick="closePopup(event)">
+  <div class="popup" id="popup">
+    <button class="popup-close" onclick="closePopup(true)">✕</button>
+    <div class="popup-artist-header">
+      <div class="popup-avatar" id="popup-avatar"></div>
+      <div class="popup-artist-info">
+        <h3 id="popup-name">ALIUS</h3>
+        <p id="popup-role">Artista</p>
+      </div>
+    </div>
+    <div class="popup-socials" id="popup-socials"></div>
+  </div>
+</div>
+</body>
+</html>
